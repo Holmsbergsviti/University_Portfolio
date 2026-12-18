@@ -250,8 +250,8 @@
   .dance-proj-grid .card .c-top{align-items:flex-start;}
   .dance-proj-grid .card .tag{flex-shrink:0;}
   /* ============ ACHIEVEMENTS ============ */
-  .cred-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:24px;}
-  @media (max-width:760px){ .cred-grid{grid-template-columns:1fr;} }
+  .cred-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-bottom:24px;}
+  @media (max-width:860px){ .cred-grid{grid-template-columns:1fr;} }
   .cred{
     border:1px solid var(--line); border-radius:var(--radius); padding:26px; position:relative; overflow:hidden;
     background:radial-gradient(360px 200px at 100% 0%, rgba(246,178,60,.10), transparent 60%), var(--surface-2);
